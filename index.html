@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Ejercicio evaluacion bootstrap
+    </title>
+    <link rel="stylesheet" href="css/estilo.css">
+    
+          <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarText" data-bs-offset="0">
+    <h1 class="bg-primary m-0"> JamFest Bootstrap edition</h1>
+    
+            <nav class="navbar navbar-expand-lg bg-primary sticky-top m-0 d-flex">
+  <div class="container-fluid text-center">
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+      <a class="navbar-brand" href="#inicio"><img id="logo" src="img/LOGO2.png"></a>
+      <ul class="navbar-nav  mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="#inicio">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#ponentes">Ponentes</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#horarios">horarios</a>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        
+      </ul>
+      
+      
+    </div>
+  </div>
+  <div class="d-flex align-items-center justify-content-center">
+                <div >
+                    <h5>Redes sociales</h5>
+                  
+                    <a target="_blank" href="https://x.com/?lang=es" class="text-white me-1"><i class="bi bi-twitter" style="font-size: 1rem;"></i></a>
+                    <a target="_blank" href="https://www.instagram.com/" class="text-white me-3"><i class="bi bi-instagram" style="font-size: 1rem;"></i></a>
+                    <a target="_blank" href="https://www.youtube.com/watch?v=vYIYIVmOo3Q" class="text-white"><i class="bi bi-youtube" style="font-size: 1rem;"></i></a>
+                </div>
+</nav>
+
+
+  <section class="m-0">
+   
+    <div class="container-fluid hero w-100" id="inicio">
+      
+    <div class="container-fluid text-center d-flex justify-content-center align-items-center min-vh-100">
+      <div class="row w-100">
+            <div class="col-12">
+              <p class="hero-text" >¡Apuntate a la JAM session con Bootstrap! hay premios para los mejores </p>
+            </div>
+      <div class="row w-100">
+          <div class="col-12">
+              <!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+    Apuntate
+</button>
+               
+          
+      </div>
+  </div>
+
+</div>
+</div>
+  </section>
+
+  <section id="ponentes">
+      <h2>Ponentes</h2>
+      <div class="container-fluid w-100 d-flex y justify-content-center">
+       
+        <div class="row">
+            <div class="col-4">
+              <div class="card" style="width: 18rem;">
+                  <img src="img/ponentea.jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title">Jorge Maldonado</h5>
+                    <p class="card-text">El Ingeniero de Software
+                          Con una sólida trayectoria en desarrollo de software, su experiencia se centra en la arquitectura de sistemas complejos y la optimización del rendimiento. Fuera del código, su pasión por los juegos de estrategia y los simuladores de gestión lo inspira a crear experiencias profundas y desafiantes.</p>
+                    <a href="https://www.linkedin.com/in/miguelcalero/" class="btn btn-primary">Linkedin</a>
+                  </div>
+                  </div>
+                  </div>
+                  
+
+                  <div class="col-4">
+              <div class="card" style="width: 18rem;">
+                  <img src="img/ponenteb.jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title">Patricia Colmado</h5>
+                    <p class="card-text">Especializado en crear interfaces intuitivas y narrativas atractivas, su trabajo se enfoca en que el jugador se sienta completamente inmerso. Su fascinación por la dirección de arte en juegos de rol (RPG) y la narrativa interactiva le permite diseñar mundos que no solo se ven bien, sino que se sienten vivos y coherentes.</p>
+                    <a href="https://www.linkedin.com/in/eleanor-m-maguire/" class="btn btn-primary">Linkedin</a>
+                  </div>
+                  </div>
+                  </div>
+
+                  <div class="col-4">
+              <div class="card" style="width: 18rem;">
+                  <img src="img/ponentec.jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title">Ana del rio </h5>
+                    <p class="card-text">Un híbrido entre el arte y la programación, se encarga de que los gráficos se vean impresionantes sin sacrificar el rendimiento. Su conocimiento en shaders y efectos visuales en tiempo real es fundamental. En su tiempo libre, encuentra inspiración en el diseño de personajes de fantasía y los ambientes cinemáticos.</p>
+                    <a href="https://www.linkedin.com/in/jorge-maldonado-presumido/" class="btn btn-primary">Linkedin</a>
+                  </div>
+              </div>
+              </div>
+        </div>
+       
+
+
+      </div>
+
+  </section>
+
+<section id="horarios">
+    <h2>Programa de eventos</h2>
+    <div class="table-responsive container w-80">
+        <table class=" table table-info">
+            <thead> 
+                <tr>
+                    <th>Horario</th>
+                    <th>Evento</th>
+                    <th>Descripcion</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>10:00</td>
+                    <td>Sesión de  Coffe and meet up para conocernos entre todos </td>
+                    <td>Una pequeña sesión para conocernos y poder hablar entre nosotros con un café en la mano </td>
+                </tr>
+
+                <tr>
+                    <td>12:00</td>
+                    <td>Explicación de las bases del concurso</td>
+                    <td>Se van a explicar las pautas y tiempos que va a seguir el evento </td>
+                </tr>
+
+                    <tr>
+                    <td>14:00</td>
+                    <td>sesion de Ramen grupal para pillar energías</td>
+                    <td> Parada tecnica para recargar los circuitos y hablar entre nosotros</td>
+                </tr>
+
+                <tr>
+                    <td>16:00</td>
+                    <td>Evento del concurso ¡Todos a programar!</td>
+                    <td> Los grupos formados se pondrán manos a la obra</td>
+                </tr>
+                  <tr>
+                    <td>22:00</td>
+                    <td>Reparto de premios a los mejores trabajos </td>
+                    <td>Todo el mundo esta invitado habrá bebida y barra libre para celebrar y olvidar </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+      
+
+<section id="galeria">
+<div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner d-flex align-items-top">
+    <div class="carousel-item active">
+      <img src="img/carruselb.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Compite contra otros desarrolladores</h5>
+        <p>Pon a prueba tu habilidad de programación contra otros profesionales</p>
+      </div>
+    </div>
+    <div class="carousel-item active">
+      <img src="img/carruselopt.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Crea experiencias increibles </h5>
+        <p>Muestranos un poco de tu arte y juntos a tus amigos dale vida a tus sueños</p>
+      </div>
+    </div>
+    <div class="carousel-item active">
+      <img src="img/carrusela.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Crea comunidad </h5>
+        <p>Haz nuevos amigos y compañeros con los que trabajar a futuro.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+</section>
+
+
+    
+    <section class="fixed-bottom">
+     
+                                <div class="progress" role="progressbar" aria-label="Example 1px high" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" style="height: 10px">
+                                <div class="progress-bar" style="width: 25%"> <label> Porcentaje de ocupación del evento:  25%  </label></div>
+                                </section>
+
+    <footer class="bg-dark text-white py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6" id="contacto">
+                <h2>Formulario Contacto</h2>
+                <form>
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label">Nombre</label>
+                        <input type="text" required class="form-control" id="nombre">
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input  type="email" class="form-control" required id="email" aria-describedby="emailHelp">
+                    </div>
+                    <div class="mb-3">
+                        <label for="mensaje" class="form-label">escriba su mensaje aqui</label>
+                        <textarea required class="form-control" name="mensaje" id="mensaje"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-success">Enviar mensaje</button>
+                </form>
+            </div>
+
+            <div class="col-md-6 d-flex align-items-center justify-content-center">
+                <div class="text-center">
+                    <h3>Redes sociales</h3>
+                    <p>Síguenos en nuestras redes para no perderte ninguna novedad del evento.</p>
+                    <a target="_blank" href="https://x.com/?lang=es" class="text-white me-3"><i class="bi bi-twitter" style="font-size: 2rem;"></i></a>
+                    <a target="_blank" href="https://www.instagram.com/" class="text-white me-3"><i class="bi bi-instagram" style="font-size: 2rem;"></i></a>
+                    <a target="_blank" href="https://www.youtube.com/watch?v=vYIYIVmOo3Q" class="text-white"><i class="bi bi-youtube" style="font-size: 2rem;"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+    
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Formulario de registro al evento </h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+         <div class="container w-80">
+            <h2>Formulario de registro al evento</h2>
+          <form class="bg-light">
+              <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre</label>
+                    <input type="text" required class="form-control" id="exampleInputPassword1">
+              </div>
+              <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Email </label>
+                    <input type="email" class="form-control" required id="exampleInputEmail1" aria-describedby="emailHelp">
+                  </div>
+              <div class="mb-3">
+                    <label for="exampleInputPassword1" class="form-label">Elija su rol en el evento </label>
+                  <select class="form-select">
+                    <option value="" default>selecciona una opcion</option>
+                      <option value="setas">Oyente</option>
+                      <option value="venas">Ponente</option>
+                      <option value="desahogo">Competidor</option>
+                      <option value="muerte-grupal">Solo vengo a mirar  </option>
+                  </select>
+              </div>
+              <div class="mb-3 form-check">
+                    <input type="checkbox"  required class="form-check-input" id="exampleCheck1">
+                    <label class="form-check-label"  for="exampleCheck1">Aseguro al apuntarme que voy a asistir al evento para no dejar plazas vacías ya que son limitadas </label>
+              </div>
+                <button type="submit" class="btn btn-success">Apuntarme</button>
+        </form>
+        </div>
+      </div>
+     
+    </div>
+  </div>
+
+</body>
+
+
+</html>
